@@ -1,7 +1,9 @@
 # Rayman 3 Readvanced
 
 > [!NOTE]
-> This project is currently still in development and as such there are no builds available to download yet. As such, please do not distribute early copies of the game. It is open source during development to make easier to contribute to and provide an easy way to view how the original game's code works. You can view the list of remaining features in [the todo document](TODO.md). Once the game is complete there will be provided builds for all supported platforms.
+> This project is currently still in development and as such there are no builds available to download yet. I ask that you please **do not** distribute early copies of the game or create any derivative work. It is only open source during development for contributions and documentations. Opening issues or pull requests for features are encouraged, but this project is strictly **no-AI**. I ask that you also respect this when it comes to any derivative work from this as it is open source in good faith.
+> 
+> You can view the list of remaining features in [the todo document](TODO.md). Once the game is complete there will be provided builds for all supported platforms and I will be happy to see more projects spun out from this, but until then I ask that you wait until it is completed.
 
 ![Title screen](assets/logo/Rayman%203%20Readvanced.png)
 
